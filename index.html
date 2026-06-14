@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BMW E92 Guide</title>
+    <meta
+      name="description"
+      content="Справочник по BMW E92: модификации, тюнинг, частые вопросы эксплуатации, разборка и сборка."
+    />
+    <link rel="preconnect" href="https://commons.wikimedia.org" />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-loading">
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader-orbit">
+        <span class="preloader-halo"></span>
+        <span class="preloader-roundel"><span></span></span>
+      </div>
+      <div class="preloader-mark">BMW E92</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+
+    <header class="site-header" aria-label="Основная навигация">
+      <a class="brand" href="#top" aria-label="BMW E92 Guide">
+        <span class="roundel" aria-hidden="true"><span></span></span>
+        <span>BMW E92 Guide</span>
+      </a>
+      <nav>
+        <a href="#mods">Модификации</a>
+        <a href="#tuning">Тюнинг</a>
+        <a href="#service">Эксплуатация</a>
+        <a href="#manuals">Разборка</a>
+        <a href="#videos">Видео</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" role="img" aria-label="BMW E92 M3, вид спереди"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">E92 / E92 LCI • 2006-2013</p>
+          <h1 id="hero-title">BMW E92</h1>
+          <p>
+            Практический справочник по купе пятого поколения 3 Series: моторы, рынки,
+            доступный тюнинг, эксплуатационные слабые места и маршруты разборки.
+          </p>
+          <div class="hero-actions" aria-label="Быстрые переходы">
+            <a class="button primary" href="#mods">Смотреть модификации</a>
+            <a class="button secondary" href="#manuals">Открыть мастерскую</a>
+          </div>
+        </div>
+        <div class="hero-strip" aria-hidden="true"></div>
+      </section>
+
+      <section class="quick-facts section-pad" aria-labelledby="facts-title">
+        <div class="section-title">
+          <p class="eyebrow">База модели</p>
+          <h2 id="facts-title">Что важно знать до покупки и работ</h2>
+        </div>
+        <div class="fact-grid">
+          <article>
+            <span>Кузов</span>
+            <strong>2-дверное купе</strong>
+            <p>Код кузова E92, платформа E9x. Безрамочные стекла, две задние посадочные зоны, ремнеподающие механизмы.</p>
+          </article>
+          <article>
+            <span>Период</span>
+            <strong>06.2006-06.2013</strong>
+            <p>LCI для купе пришел в 2010 году: изменились оптика, бамперы, решетка, часть электроники и моторная линейка.</p>
+          </article>
+          <article>
+            <span>Привод</span>
+            <strong>RWD / xDrive</strong>
+            <p>Задний привод базовый. xDrive встречается на 325i/328i/330i/335i, 320d/330d в зависимости от рынка и года.</p>
+          </article>
+          <article>
+            <span>Колеса</span>
+            <strong>5x120</strong>
+            <p>Типовой BMW-размер ступиц E9x. Перед установкой нештатных колес проверяйте вылет, ширину и клиренс арок.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="mods" class="section-pad surface" aria-labelledby="mods-title">
+        <div class="section-title wide">
+          <p class="eyebrow">Модификации</p>
+          <h2 id="mods-title">Линейка E92 по рынкам</h2>
+          <p>
+            BMW продавала E92 разными наборами для Европы, Северной Америки и отдельных локальных рынков.
+            Таблица объединяет основные заводские версии купе; точную комплектацию всегда проверяйте по VIN.
+          </p>
+        </div>
+        <div class="toolbar" aria-label="Фильтры модификаций">
+          <button class="filter active" data-filter="all" type="button">Все</button>
+          <button class="filter" data-filter="petrol" type="button">Бензин</button>
+          <button class="filter" data-filter="diesel" type="button">Дизель</button>
+          <button class="filter" data-filter="m" type="button">M</button>
+          <button class="filter" data-filter="xdrive" type="button">xDrive</button>
+          <label class="search-box">
+            <span>Поиск</span>
+            <input id="modSearch" type="search" placeholder="N54, 335i, дизель..." />
+          </label>
+        </div>
+        <div class="mod-grid" id="modGrid"></div>
+      </section>
+
+      <section id="tuning" class="section-pad" aria-labelledby="tuning-title">
+        <div class="section-title wide">
+          <p class="eyebrow">Тюнинг</p>
+          <h2 id="tuning-title">Доступные направления без потери логики автомобиля</h2>
+          <p>
+            У E92 нет одного правильного рецепта. Атмосферные версии лучше раскрываются подвеской и обслуживанием,
+            335i дает большой прирост софтверно, а M3 требует сначала закрыть профилактику S65.
+          </p>
+        </div>
+        <div class="tuning-layout">
+          <article class="tuning-card">
+            <div class="card-kicker">N52 / N53 / N43</div>
+            <h3>Атмосферные версии</h3>
+            <ul>
+              <li>Сначала: масло, DISA/Valvetronic, система охлаждения, вакуумные и вентиляционные линии.</li>
+              <li>Практичный прирост: выпуск, трехступенчатый впуск для N52B30, калибровка, облегченные колеса.</li>
+              <li>Лучший эффект за деньги: свежие амортизаторы, сайлентблоки, тормозная жидкость DOT 4 LV, качественная резина.</li>
+            </ul>
+          </article>
+          <article class="tuning-card accent-blue">
+            <div class="card-kicker">N54 / N55</div>
+            <h3>335i и 335is</h3>
+            <ul>
+              <li>Stage 1: прошивка под качественный бензин, свечи с меньшим зазором, диагностика топливной системы.</li>
+              <li>Stage 2: интеркулер, charge pipe, даунпайпы с учетом законодательства, усиленное охлаждение.</li>
+              <li>Перед мощностью: HPFP, форсунки, катушки, турбины/вестгейты, масляные течи, температура масла.</li>
+            </ul>
+          </article>
+          <article class="tuning-card accent-red">
+            <div class="card-kicker">S65</div>
+            <h3>M3 / GTS-стиль</h3>
+            <ul>
+              <li>База: вкладыши шатунов, актуаторы дросселей, VANOS-соленоиды, свежий 10W-60 по допуску.</li>
+              <li>Доработки: выхлоп, впуск, софт, тормозные колодки под трек, охлаждение и геометрия подвески.</li>
+              <li>Не гнаться за цифрами: S65 ценен откликом, балансом и оборотами, а не дешевым приростом момента.</li>
+            </ul>
+          </article>
+          <article class="tuning-card accent-gray">
+            <div class="card-kicker">Шасси</div>
+            <h3>Подвеска и тормоза</h3>
+            <ul>
+              <li>Ежедневно: Bilstein/Koni или OEM M Sport, новые опоры, рычаги, стойки стабилизатора.</li>
+              <li>Активно: coilover-комплект с нормальной регулировкой, развальные пластины, усиленные втулки подрамника.</li>
+              <li>Тормоза: свежая жидкость, армированные шланги, правильные колодки. Big brake kit нужен не всем.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="service" class="section-pad surface" aria-labelledby="service-title">
+        <div class="section-title wide">
+          <p class="eyebrow">Эксплуатация</p>
+          <h2 id="service-title">Частые вопросы владельцев</h2>
+        </div>
+        <div class="faq-grid" id="faqGrid"></div>
+      </section>
+
+      <section id="manuals" class="section-pad workshop" aria-labelledby="manuals-title">
+        <div class="section-title wide">
+          <p class="eyebrow">Мастерская</p>
+          <h2 id="manuals-title">Сборка и разборка: рабочие маршруты</h2>
+          <p>
+            Это оригинальные краткие инструкции по порядку работ. Для точных моментов затяжки, одноразовых болтов,
+            пиротехники, специнструмента и процедур программирования используйте BMW TIS или профессиональный мануал.
+          </p>
+        </div>
+
+        <div class="safety-band">
+          <strong>Перед любой работой</strong>
+          <span>VIN-проверка деталей</span>
+          <span>Отключить минус АКБ при SRS/электрике</span>
+          <span>Машину ставить на штатные точки подъема</span>
+          <span>Фото и маркировка крепежа по пакетам</span>
+        </div>
+
+        <div class="manual-layout">
+          <aside class="manual-nav" aria-label="Разделы мастерской">
+            <button class="manual-tab active" data-manual="body" type="button">Кузов</button>
+            <button class="manual-tab" data-manual="engine" type="button">Двигатель</button>
+            <button class="manual-tab" data-manual="chassis" type="button">Ходовая</button>
+            <button class="manual-tab" data-manual="interior" type="button">Салон</button>
+            <button class="manual-tab" data-manual="m3" type="button">M3</button>
+          </aside>
+          <div class="manual-content" id="manualContent"></div>
+        </div>
+      </section>
+
+      <section id="videos" class="section-pad" aria-labelledby="videos-title">
+        <div class="section-title wide">
+          <p class="eyebrow">Видео-подсказки</p>
+          <h2 id="videos-title">Темы, которые стоит открыть перед работой</h2>
+          <p>
+            Ссылки ведут на релевантный поиск YouTube, чтобы можно было выбрать свежий ролик под конкретный мотор,
+            год выпуска и уровень инструмента.
+          </p>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+      </section>
+
+      <section class="section-pad sources" aria-labelledby="sources-title">
+        <div class="section-title wide">
+          <p class="eyebrow">Источники</p>
+          <h2 id="sources-title">Откуда взята справочная база</h2>
+          <p>
+            Сайт не является официальным документом BMW и не заменяет заводскую ремонтную документацию.
+            Заводские инструкции и моменты затяжки нужно сверять по BMW TIS или лицензированному руководству.
+          </p>
+        </div>
+        <div class="source-grid">
+          <a href="https://en.wikipedia.org/wiki/BMW_3_Series_(E90)" target="_blank" rel="noreferrer">BMW 3 Series E90/E91/E92/E93</a>
+          <a href="https://ru.wikipedia.org/wiki/BMW_E92" target="_blank" rel="noreferrer">BMW E92, русская справка</a>
+          <a href="https://en.wikipedia.org/wiki/BMW_M3" target="_blank" rel="noreferrer">BMW M3 E90/E92/E93</a>
+          <a href="https://en.wikipedia.org/wiki/BMW_S65" target="_blank" rel="noreferrer">BMW S65</a>
+          <a href="https://en.wikipedia.org/wiki/BMW_N52" target="_blank" rel="noreferrer">BMW N52</a>
+          <a href="https://en.wikipedia.org/wiki/BMW_N54" target="_blank" rel="noreferrer">BMW N54</a>
+          <a href="https://en.wikipedia.org/wiki/BMW_N47" target="_blank" rel="noreferrer">BMW N47</a>
+          <a href="https://en.wikipedia.org/wiki/BMW_N57" target="_blank" rel="noreferrer">BMW N57</a>
+          <a href="https://www.bmwusa.com/owners-manuals.html" target="_blank" rel="noreferrer">BMW Digital Owner's Manual</a>
+          <a href="https://www.bmwtis.com/" target="_blank" rel="noreferrer">Официальный BMW TIS</a>
+          <a href="https://www.newtis.info/tisv2/a/en/" target="_blank" rel="noreferrer">newTIS: закрыт по требованию BMW</a>
+          <a href="https://www.realoem.com/" target="_blank" rel="noreferrer">RealOEM: схемы и номера деталей</a>
+          <a href="https://commons.wikimedia.org/wiki/File:BMW_E92_front_20080325.jpg" target="_blank" rel="noreferrer">Фото BMW E92: Rudolf Stricker, CC BY-SA/GFDL</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>BMW E92 Guide</span>
+      <span>Справочник для владельца, покупателя и мастера</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
